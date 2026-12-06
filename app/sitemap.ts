@@ -2,7 +2,7 @@ import { MetadataRoute } from "next";
 import { careerNumbers } from "@/lib/careerNumbers";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://degree2trade.com";
+  const baseUrl = "https://www.degree2trade.com";
 
   // Programmatic comparison pages (one canonical direction per pair).
   const compareKeys = careerNumbers.map((c) => c.key);

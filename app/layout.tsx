@@ -15,16 +15,17 @@ const workSans = Work_Sans({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://degree2trade.com"),
+  metadataBase: new URL("https://www.degree2trade.com"),
   title: "Degree2Trade - Find Trade Careers That Match Your Degree",
   description:
     "Free 90-second career quiz helps college graduates discover high-paying careers in skilled trades. Match your degree to electrician, nursing, HVAC, and more.",
+  alternates: { canonical: "./" },
   keywords: ["trade careers", "college graduate jobs", "skilled trades", "career quiz", "degree to trade"],
   openGraph: {
     title: "Degree2Trade - Your Degree is Your Advantage",
     description: "Find high-paying trade careers that match your degree in 90 seconds.",
     type: "website",
-    url: "https://degree2trade.com",
+    url: "https://www.degree2trade.com",
   },
   robots: {
     index: true,
@@ -42,18 +43,18 @@ export default function RootLayout({
     "@graph": [
       {
         "@type": "Organization",
-        "@id": "https://degree2trade.com/#organization",
+        "@id": "https://www.degree2trade.com/#organization",
         name: "Degree2Trade",
-        url: "https://degree2trade.com",
+        url: "https://www.degree2trade.com",
         description:
           "Helping college graduates discover high-paying careers in skilled trades.",
       },
       {
         "@type": "WebSite",
-        "@id": "https://degree2trade.com/#website",
-        url: "https://degree2trade.com",
+        "@id": "https://www.degree2trade.com/#website",
+        url: "https://www.degree2trade.com",
         name: "Degree2Trade",
-        publisher: { "@id": "https://degree2trade.com/#organization" },
+        publisher: { "@id": "https://www.degree2trade.com/#organization" },
         dateModified: CONTENT_LAST_UPDATED_ISO,
       },
     ],
